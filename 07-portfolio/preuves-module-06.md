@@ -1,0 +1,14 @@
+# Preuves du Module 06
+
+GUIDE-Decouverte-Agents-Skills · 14 décembre 2026.
+
+| Séance | Lien avec cette pratique | Preuve disponible et limite |
+| --- | --- | --- |
+| S21 · Organiser | Séparer lecture et production, respecter les chemins | Arborescence locale observée ; aucune preuve personnelle antérieure S21 fournie ici. |
+| S22 · Produire et tester | Rédiger un changement limité et contrôler | Guide local et recette S24 ; aucun travail antérieur S22 attribué au candidat. |
+| S23 · Versionner | Comparer travail, index et commit | Dépôt production initialisé sur main ; premier commit en préparation ; aucune preuve personnelle antérieure S23 ajoutée. |
+| S24 · Documenter et prouver | README, workflow, état observé et reprise | Quatre pièces créées ; voir preuve-24-documentation.md. Publication et validation pédagogique en attente. |
+
+Cette pratique complète les onze rubriques du support S24 sans modification du support. Les dépôts de démonstration S23 et l’application Module 06 restent des références de l’atelier, pas des preuves de réalisation personnelle du guide.
+
+Décision du pilote : à renseigner après relecture. Aucun succès ni travail historique inventé.

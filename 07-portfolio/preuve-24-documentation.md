@@ -1,0 +1,39 @@
+# Preuve S24 · Documentation
+
+GUIDE-Decouverte-Agents-Skills · 14 décembre 2026.
+
+## État initial
+
+Production vide, sans Git propre. Clone de lecture propre au SHA `c82f95bc9d46711013adb11f692bcd915f559ce0`. README et .gitignore du parent déjà modifiés, à préserver. Audit initial conservé hors production dans pratiques/AUDIT-PRATIQUES-2026-12-14.md.
+
+## Décisions et changement
+
+Le pilote a confirmé le titre et le public, puis validé les exemples doc-coauthoring, pdf, webapp-testing et le plan. Huit fichiers créés dans production : README, page docs, configuration, exclusions et quatre pièces. Synthèses originales en français avec attribution. Les exemples de tâches décrits sont proposés, sans prétendre les avoir exécutés.
+
+## Contrôles observés
+
+Audit préalable : `npm.cmd run build` et `npm.cmd run check` dans le parent, codes 0 ; accueil portable S24 relu dans Chrome, recette partielle. Ces résultats précèdent la rédaction et ne prouvent pas le rendu de ce guide.
+
+Pendant la rédaction : lecture par Get-Content des notices et licences ; `git -C s24-readme-pages/sources/skills status --short` vide.
+
+Contrôle Python local exécuté : huit fichiers attendus présents, cinq liens Markdown relatifs résolus, texte UTF-8 sans caractère de remplacement, en-tête Jekyll correct, thème Cayman, trois références présentes, absence de .git autonome. Résultat : RÉUSSI. Aucun lien relatif dans docs ne sort de ce dossier.
+
+Les trois URL GitHub des notices, figées au SHA source, ont été ouvertes par l’outil web avec succès. Les autres liens externes n’ont pas fait l’objet d’un contrôle distant individuel.
+
+Après production : `npm.cmd run build` puis `npm.cmd run check` dans le parent, codes 0. La compilation régénère dist uniquement ; elle ne construit pas le Markdown du guide.
+
+Tentative de relecture dans VS Code via Computer Use : l’automatisation n’a pas ouvert de manière fiable le fichier demandé (état d’accessibilité indisponible, document différent dans la capture). Aucun rendu du guide déclaré validé. Ruby, bundle et pandoc non trouvés par Get-Command ; aucun outil supplémentaire installé.
+
+La dernière commande `git -C .. status --short` a été refusée pour différence de propriétaire du dépôt parent. Aucune exception safe.directory ajoutée ; cette dernière lecture n’a donc pas confirmé son statut. Le clone source reste lisible et sa sortie de statut est vide.
+
+## Écarts et correction
+
+Pas de défaut de code corrigé. La configuration utilise le titre exact choisi par le pilote plutôt que le titre d’exemple des instructions. Aucun fichier LICENSE propre à doc-coauthoring trouvé ; aucune licence n’est supposée pour cet exemple.
+
+## Limites et décision humaine
+
+Recette statique réussie. Le 14 décembre 2026, le pilote déclare « la relecture est faite » et demande de passer à l’étape suivante. Cette déclaration est consignée comme relecture humaine, sans lui attribuer une recette Jekyll ou mobile non précisée. Validation pédagogique À PRENDRE PAR LE PILOTE.
+
+`git init --initial-branch=main` : code 0. `git rev-parse --show-toplevel` : racine exacte production. `git status --short --branch` : main sans commit, huit fichiers à sélectionner. `git remote -v` : sortie vide. Contrôle des exclusions : .env, .env.local, test.pem, node_modules/test et _site/index.html sont exclus ; .env.example ne l’est pas (code 1 attendu de git check-ignore pour ce dernier).
+
+Premier commit en préparation à la date de cette rédaction. Son SHA et son état final seront relevés après exécution. Rendu Jekyll, recette mobile finale et autres liens externes à contrôler. Création distante, push et activation Pages NON RÉALISÉS. URL publique NON VÉRIFIÉE.
