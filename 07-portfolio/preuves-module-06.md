@@ -12,3 +12,5 @@ GUIDE-Decouverte-Agents-Skills · 14 décembre 2026.
 Cette pratique complète les onze rubriques du support S24 sans modification du support. Les dépôts de démonstration S23 et l’application Module 06 restent des références de l’atelier, pas des preuves de réalisation personnelle du guide.
 
 Décision du pilote : à renseigner après relecture. Aucun succès ni travail historique inventé.
+
+Extension S24 autorisée : site Vite au style LN-IA et carte auteur reliée. Compilation et contrôle locaux réussis, interactions filtre/quiz vérifiées dans Chrome. La publication Pages via Actions remplace la proposition initiale main:/docs ; son résultat reste à consigner après exécution. Les onze rubriques du parent ne sont pas modifiées.

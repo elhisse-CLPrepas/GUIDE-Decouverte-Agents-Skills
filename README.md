@@ -8,7 +8,19 @@ Un guide en français pour les participants débutants LN-IA : découvrir les Ag
 
 ## Lire le guide
 
-Ouvrir [le guide](docs/index.md) dans l’aperçu Markdown de VS Code (`Ctrl+Maj+V`). Cette lecture locale ne nécessite aucune installation de skill. La page est préparée pour Jekyll et le thème Cayman ; ouvrir le Markdown dans un navigateur ne reproduit pas un site Jekyll.
+Le site Vite propose une lecture complète, trois exemples filtrables, un quiz, un thème clair/sombre et une [carte auteur locale](public/auteur/index.html). Le texte source reste disponible dans [le guide Markdown](docs/index.md). Aucun skill tiers à installer pour lire le guide.
+
+Depuis ce dépôt, avec Node.js 22.12 ou plus récent :
+
+```powershell
+npm ci
+npm run dev
+npm run build
+npm run check
+npm run preview
+```
+
+Ouvrir l’adresse Vite affichée, sous `/GUIDE-Decouverte-Agents-Skills/`. La compilation pré-rend le Markdown dans le HTML ; les interactions sont écrites en TypeScript strict.
 
 ## Trois exemples
 
@@ -33,10 +45,12 @@ Référence : [anthropics/skills](https://github.com/anthropics/skills), copie l
 
 ## Contrôler et reprendre
 
-Vérifier les chemins relatifs, les trois références figées au SHA source et la cohérence README/site. Pour relire le site localement, utiliser l’aperçu Markdown ; le rendu final Cayman doit encore être vérifié avec Jekyll ou après une publication Pages autorisée. Ce dépôt documentaire ne possède pas de commande npm. Les contrôles `npm.cmd run build` et `npm.cmd run check` concernent uniquement le projet parent S24.
+`npm run build` vérifie TypeScript et produit dist avec Vite. `npm run check` contrôle le guide pré-rendu, les ancres et ressources du guide et de l’auteur, le sous-chemin Pages et l’identité du logo. Le workflow GitHub Actions installe les dépendances verrouillées, exécute ces deux contrôles et publie uniquement dist. Les dépendances et dist sont exclus du Git. Les contrôles du parent S24 restent distincts et son code est préservé.
+
+La demande Vite du pilote remplace le scénario Jekyll initial : docs/_config.yml reste une trace historique, il n’est pas utilisé au déploiement. Pages utilise GitHub Actions et non main:/docs. La carte auteur vient du ZIP fourni ; la copie corrige le retour au guide, retire une dépendance CSS absente et le pied auteur dupliqué. L’archive originale est conservée hors du dépôt. Les polices Google Fonts sont facultatives : des polices système prennent le relais sans réseau.
 
 ## État de publication
 
 Production locale rédigée, contrôles statiques réussis ; relecture déclarée faite par le pilote le 14 décembre 2026. Premier commit : `7f6edbd10e9acb0d8d5e5a98aceae4f8ccc8555e`. [Dépôt GitHub public](https://github.com/elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills) créé ; origin configuré et premier push de main réussi au commit `d4023f03b4e06f474ce73cedd456812f1927853a`, incluant le logo LN-IA. Arbre propre et branche synchronisée après ce push. Activation Pages : NON RÉALISÉE ; URL du site : NON VÉRIFIÉE. Décision pédagogique : À PRENDRE PAR LE PILOTE.
 
-Le pilote a autorisé la création du dépôt public `elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills`, la configuration origin et le push de main, avec le logo LN-IA fourni. La publication Pages depuis `main:/docs` reste à autoriser séparément. Modifier le README seul ne met pas à jour la page du site : adapter aussi `docs/index.md`.
+Le pilote a autorisé le dépôt public, origin et main, puis demandé la configuration et le déploiement GitHub Pages avec Vite et le style LN-IA. Cette migration publie dist via GitHub Actions, sans domaine personnalisé. Activation et résultat du déploiement à consigner après exécution. Pour revenir en arrière, désactiver Pages ou versionner un retour à la version précédente. Modifier docs/index.md puis reconstruire pour actualiser le guide public.

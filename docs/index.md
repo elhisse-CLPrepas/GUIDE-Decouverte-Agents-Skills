@@ -7,13 +7,15 @@ title: GUIDE-Decouverte-Agents-Skills
 
 <img src="assets/logo-LN-IA.png" alt="Logo LN-IA" width="360" style="max-width:100%;height:auto;">
 
-Guide pour les participants débutants LN-IA · Prof. Abderrahman EL HISSE · 14 décembre 2026.
+Guide pour les participants débutants LN-IA ·
+ Prof. Abderrahman EL HISSE · 14 décembre 2026.
 
 ## Une méthode de travail dans un dossier
 
 Un Agent Skill rassemble des instructions et, selon le cas, des ressources ou des scripts pour aider un assistant à accomplir une tâche spécialisée. Le fichier `SKILL.md` décrit son rôle : un en-tête indique notamment son nom et les situations où il peut être utile, puis le texte présente la méthode.
 
-Un skill ne garantit pas la qualité du résultat. Il faut comprendre les fichiers lus, les actions proposées et le contrôle qui permettra d’accepter le travail. Les outils et dépendances nécessaires varient selon l’environnement. Les exemples étudiés ici proviennent de l’implémentation Anthropic pour Claude ; leur lecture ne démontre pas leur compatibilité avec tous les assistants.
+Un skill ne garantit pas la qualité du résultat.
+Il faut comprendre les fichiers lus, les actions proposées et le contrôle qui permettra d’accepter le travail. Les outils et dépendances nécessaires varient selon l’environnement. Les exemples étudiés ici proviennent de l’implémentation Anthropic pour Claude ; leur lecture ne démontre pas leur compatibilité avec tous les assistants.
 
 Pour commencer, lire la description, repérer les entrées attendues et les sorties, puis identifier les scripts éventuels. Dans cette pratique, nous lisons les exemples sans les installer ni les exécuter.
 
@@ -73,4 +75,4 @@ Synthèses françaises originales réalisées à partir du [README Anthropic](ht
 
 Les fichiers [licence pdf](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/LICENSE.txt) et [licence webapp-testing](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/LICENSE.txt) indiquent Apache 2.0. Aucun fichier de licence propre à doc-coauthoring n’a été trouvé dans le clone étudié : ne pas lui attribuer automatiquement la licence des autres exemples. Consulter également les [notices tierces](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/THIRD_PARTY_NOTICES.md) avant de réutiliser du code ou des ressources.
 
-Les descriptions correspondent à cette révision, sans vérification de la dernière version en ligne. Aucun skill tiers installé, aucun script tiers exécuté. La publication Pages et son rendu final restent à vérifier après autorisation. La décision pédagogique appartient au pilote.
+Les descriptions correspondent à cette révision, sans vérification de la dernière version en ligne. Aucun skill tiers installé, aucun script tiers exécuté. Le pilote a demandé un site Vite au style LN-IA : ce texte est intégré au HTML à la compilation, puis publié via GitHub Actions. La décision pédagogique appartient au pilote.

@@ -16,3 +16,9 @@ GUIDE-Decouverte-Agents-Skills · LN-IA · 14 décembre 2026.
 Critères : guide accessible à un débutant, trois exemples sourcés au SHA, aucun lien du site hors docs, quatre pièces aux chemins imposés, état initial distinct des résultats. Aucun succès distant anticipé.
 
 Retour possible : conserver cette V1 pour comparaison et corriger uniquement les fichiers de production. Aucune suppression ni modification du clone ou des archives. Les onze rubriques du parent restent intactes. Un test technique ne vaut pas validation pédagogique.
+
+## Extension Vite demandée par le pilote
+
+Le pilote demande la configuration Pages et le déploiement distant avec Vite, style LN-IA et liaison auteur. Le scénario Jekyll précédent est remplacé par GitHub Actions publiant dist depuis main. Sources HTML/CSS/TypeScript, guide Markdown pré-rendu, dépendances verrouillées et carte auteur locale issue du ZIP fourni. Archive et code parent préservés.
+
+Production : interface responsive bleu nuit/or, filtres, cas dépliables, quiz, thème et progression de lecture. Tests locaux : npm run build et npm run check réussis ; audit npm après mise à jour Vite 8.4.3 sans vulnérabilité. Dans Chrome, rendu large et fenêtre étroite observés, filtre Documents réussi, quiz 3/3 et remise à zéro réussis, carte auteur et retour présents. Déploiement distant encore à exécuter à cette rédaction. La recette à 390 px et la vérification du site public restent à faire.

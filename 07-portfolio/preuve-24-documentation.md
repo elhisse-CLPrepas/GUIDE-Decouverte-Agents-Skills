@@ -55,3 +55,15 @@ Commit logo : `d4023f03b4e06f474ce73cedd456812f1927853a`. Contrôle des chemins 
 `gh repo create elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills --public` : code 0, URL https://github.com/elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills. Racine production contrôlée, origin ajouté vers cette seule cible ; git ls-remote origin : sortie vide, code 0 avant push. `git push --set-upstream origin main` : code 0. git ls-remote origin refs/heads/main renvoie d4023f03b4e06f474ce73cedd456812f1927853a. git status --short --branch : main...origin/main sans modification. Cette mise à jour consigne le résultat dans un commit de suivi à pousser dans le même périmètre autorisé.
 
 L’état NON RÉALISÉ mentionné plus haut décrit les étapes antérieures. État courant : dépôt et premier push RÉALISÉS ; activation Pages NON RÉALISÉE, URL du site NON VÉRIFIÉE. Validation pédagogique au pilote.
+
+## Migration Vite et déploiement Pages demandés
+
+État initial : dépôt Markdown public, Pages inactif. Demande explicite du pilote : configurer et déployer GitHub Pages avec Vite avancé, style LN-IA et page auteur du ZIP fourni. Ce nouveau périmètre remplace le scénario Jekyll : publication de dist via GitHub Actions depuis main, sans domaine personnalisé. Retour possible par désactivation Pages ou commit de retour.
+
+Production : HTML sémantique, CSS responsive bleu nuit/or, TypeScript strict ; guide Markdown pré-rendu au build, filtres de trois exemples, cas dépliables, thème clair/sombre avec stockage local facultatif, progression et quiz. Logo original conservé. La carte auteur est copiée depuis 05-AUTEUR-LN-IA.zip : photo, logo, styles, script d’impression et HTML ; correction du retour au guide, retrait de la référence CSS absente et du bloc auteur dupliqué. ZIP et projet auteur d’origine non modifiés.
+
+Correction observée : audit npm initial signalant Vite 8.0.13. Mise à jour ciblée vers 8.4.3 ; installation verrouillée et audit suivant : zéro vulnérabilité. npm run build et npm run check : codes 0, guide pré-rendu et chemins du guide/auteur valides sous le sous-chemin du dépôt.
+
+Recette Chrome locale : accueil visible à largeur étroite puis large, logo et schéma visibles ; filtre Documents donnant un exemple, quiz bonnes réponses donnant 3/3 puis réinitialisation effaçant le résultat. Carte auteur ouverte avec portrait et lien Retour au guide. Pas de validation pédagogique déduite du quiz. Recette mobile 390 px, thème et publication publique encore à vérifier.
+
+Workflow ajouté : checkout, Node 24, npm ci, build, check, artefact dist puis deploy-pages. Pages n’est pas encore déclaré déployé à ce stade ; preuves Actions et URL à relever après exécution.
