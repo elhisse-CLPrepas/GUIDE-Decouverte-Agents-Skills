@@ -14,3 +14,5 @@ Cette pratique complète les onze rubriques du support S24 sans modification du 
 Décision du pilote : à renseigner après relecture. Aucun succès ni travail historique inventé.
 
 Extension S24 autorisée : site Vite au style LN-IA et carte auteur reliée. Compilation et contrôle locaux réussis, interactions filtre/quiz vérifiées dans Chrome. La publication Pages via Actions remplace la proposition initiale main:/docs ; son résultat reste à consigner après exécution. Les onze rubriques du parent ne sont pas modifiées.
+
+Résultat : site Vite publié par Actions (exécution 49360824017 réussie) à https://elhisse-clprepas.github.io/GUIDE-Decouverte-Agents-Skills/. Carte auteur reliée, navigation aller-retour publique vérifiée. Preuve S24 mise à jour avec état initial, corrections, résultat observé et limites. Décision pédagogique au pilote.

@@ -67,3 +67,11 @@ Correction observée : audit npm initial signalant Vite 8.0.13. Mise à jour cib
 Recette Chrome locale : accueil visible à largeur étroite puis large, logo et schéma visibles ; filtre Documents donnant un exemple, quiz bonnes réponses donnant 3/3 puis réinitialisation effaçant le résultat. Carte auteur ouverte avec portrait et lien Retour au guide. Pas de validation pédagogique déduite du quiz. Recette mobile 390 px, thème et publication publique encore à vérifier.
 
 Workflow ajouté : checkout, Node 24, npm ci, build, check, artefact dist puis deploy-pages. Pages n’est pas encore déclaré déployé à ce stade ; preuves Actions et URL à relever après exécution.
+
+### Résultat de publication observé
+
+Activation Pages par gh api POST repos/elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills/pages avec build_type=workflow : code 0. URL retournée : https://elhisse-clprepas.github.io/GUIDE-Decouverte-Agents-Skills/. Commit Vite poussé : ee1e0cf112ae6dcd40cd72c5f3966657e624f5ae. Exécution https://github.com/elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills/actions/runs/49360824017 : completed, success. Jobs build et deploy : success ; npm ci, build et check réussis sur Node 24 dans Actions.
+
+Chrome public : URL HTTPS réelle ouverte, titre du guide, logo et style bleu nuit/or visibles. Menu ouvert dans une fenêtre étroite ; lien L’auteur suivi vers /GUIDE-Decouverte-Agents-Skills/auteur/, carte visible ; lien Retour au guide suivi avec succès. En local, thème clair activé et libellé devenu Activer le thème sombre. Limites : interactions quiz/filtre contrôlées localement, sans répétition exhaustive sur le serveur ; fenêtre étroite observée, mais recette à 390 px exactement non achevée. Les trois références source restent celles vérifiées lors de la rédaction. Les liens sociaux de la carte auteur ne sont pas retestés individuellement.
+
+État courant : configuration Pages et premier déploiement RÉALISÉS, URL du guide et carte auteur VÉRIFIÉES. Les statuts antérieurs sont historiques. Cette mise à jour documentaire consigne le premier déploiement et sera poussée dans le périmètre autorisé. Validation pédagogique toujours au pilote.

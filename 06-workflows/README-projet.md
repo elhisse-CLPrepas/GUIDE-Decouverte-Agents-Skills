@@ -15,3 +15,5 @@ Le pilote a autorisé le dépôt public elhisse-CLPrepas/GUIDE-Decouverte-Agents
 Contrôles et limites : voir ../07-portfolio/preuve-24-documentation.md. Décision pédagogique à prendre par le pilote.
 
 Périmètre complémentaire autorisé par la demande Vite : sources HTML/CSS/TypeScript, configuration Vite, package et verrou npm, script de contrôle, workflow GitHub Actions, copie auteur et ressources publiques, mise à jour des quatre pièces. Dépôt et branche inchangés, dist seul publié, aucun domaine personnalisé. Les mentions main:/docs et Pages non autorisé ci-dessus décrivent le périmètre antérieur.
+
+État courant : Pages activé en mode workflow et site publié à https://elhisse-clprepas.github.io/GUIDE-Decouverte-Agents-Skills/. Carte auteur : sous-chemin auteur/. Exécution Actions 49360824017 réussie pour ee1e0cf. Voir le README et la preuve S24 pour les contrôles et limites. Chaque push sur main déclenche les contrôles et un nouveau déploiement de dist.
