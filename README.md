@@ -1,5 +1,7 @@
 # GUIDE-Decouverte-Agents-Skills
 
+<img src="docs/assets/logo-LN-IA.png" alt="Logo LN-IA" width="360">
+
 Atelier LN-IA · Prof. Abderrahman EL HISSE · Lundi 14 décembre 2026.
 
 Un guide en français pour les participants débutants LN-IA : découvrir les Agent Skills à travers trois exemples du dépôt Anthropic, puis documenter une production vérifiable.
@@ -37,4 +39,4 @@ Vérifier les chemins relatifs, les trois références figées au SHA source et 
 
 Production locale rédigée, contrôles statiques réussis ; relecture déclarée faite par le pilote le 14 décembre 2026. Dépôt Git autonome sur main ; premier commit créé : `7f6edbd10e9acb0d8d5e5a98aceae4f8ccc8555e` (huit fichiers, arbre propre après enregistrement). Création GitHub, push et activation Pages : NON RÉALISÉS pendant cette pratique. URL publique : NON VÉRIFIÉE. Décision pédagogique : À PRENDRE PAR LE PILOTE.
 
-La cible distante, sa visibilité et la source `main:/docs` seront soumises séparément. Modifier le README seul ne met pas à jour la page du site : adapter aussi `docs/index.md`.
+Le pilote a autorisé la création du dépôt public `elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills`, la configuration origin et le push de main, avec le logo LN-IA fourni. La publication Pages depuis `main:/docs` reste à autoriser séparément. Modifier le README seul ne met pas à jour la page du site : adapter aussi `docs/index.md`.

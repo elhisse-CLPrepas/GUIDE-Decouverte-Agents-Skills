@@ -10,6 +10,6 @@ Le site est destiné à Jekyll, thème Cayman, source main:/docs à confirmer lo
 
 Le pilote a déclaré la relecture faite et demandé de passer à l’étape suivante le 14 décembre 2026. `git init --initial-branch=main` a initialisé production ; `git rev-parse --show-toplevel` confirme sa racine autonome. Les huit fichiers ont été explicitement indexés, le diff complet relu et `git diff --cached --check` réussi. Premier commit : `7f6edbd10e9acb0d8d5e5a98aceae4f8ccc8555e`. État observé ensuite : main, arbre propre, aucun remote. Une mise à jour documentaire consigne ce résultat dans un commit de suivi.
 
-Avant chaque acte distant : soumettre compte/dépôt, branche, fichiers, visibilité, source Pages, effets et retour possible. Cible historique proposée dans le prompt : elhisse-CLPrepas/demo-s24-guide-skills, non confirmée ; le titre choisi ne décide pas automatiquement du nom du dépôt. Création, push et activation Pages sont distincts. Ne jamais pousser vers anthropics/skills.
+Le pilote a autorisé le dépôt public elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills, origin et le push de main, avec le logo fourni. Contenu autorisé : les huit fichiers et docs/assets/logo-LN-IA.png. Création et premier push en préparation. L’activation Pages depuis main:/docs reste séparée et non autorisée. Toute correction ultérieure pourra être versionnée ; aucun push forcé ni écrasement d’un historique existant. Ne jamais pousser vers anthropics/skills.
 
 Contrôles et limites : voir ../07-portfolio/preuve-24-documentation.md. Décision pédagogique à prendre par le pilote.

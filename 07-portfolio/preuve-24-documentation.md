@@ -41,3 +41,9 @@ Premier commit réalisé : `7f6edbd10e9acb0d8d5e5a98aceae4f8ccc8555e`, message �
 Incident : la différence de propriétaire a aussi bloqué production. Résolution par option `git -c safe.directory=<racine exacte de production>` limitée aux commandes exécutées, sans modification de configuration globale. La sélection, le contrôle et le commit ont ensuite réussi. Cette mise à jour documentaire consigne les observations dans un commit de suivi.
 
 Rendu Jekyll, recette mobile finale et autres liens externes à contrôler. Création distante, push et activation Pages NON RÉALISÉS. URL publique NON VÉRIFIÉE.
+
+## Logo et périmètre distant autorisé
+
+Le pilote autorise explicitement la création du dépôt public elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills, origin et le push de main. Il demande le logo pratiques/logo-LN-IA.png. Copie sans transformation vers docs/assets/logo-LN-IA.png et insertion dans README et docs/index.md avec texte alternatif. SHA-256 source et copie identiques : C5DEB19A2D80B8C53939844FBDCD3ED80FF5ADCDD2F865E77F22FFA176E4C963.
+
+Compte GitHub observé par gh api user : elhisse-CLPrepas. Consultation de la cible : HTTP 404 avant création. La création et le push restent à exécuter à cet instant. Pages non autorisé et non activé par cette étape.

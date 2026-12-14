@@ -5,6 +5,8 @@ title: GUIDE-Decouverte-Agents-Skills
 
 # Découvrir les Agent Skills
 
+<img src="assets/logo-LN-IA.png" alt="Logo LN-IA" width="360" style="max-width:100%;height:auto;">
+
 Guide pour les participants débutants LN-IA · Prof. Abderrahman EL HISSE · 14 décembre 2026.
 
 ## Une méthode de travail dans un dossier
