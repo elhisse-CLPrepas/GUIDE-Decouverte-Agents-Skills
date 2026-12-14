@@ -11,7 +11,7 @@ GUIDE-Decouverte-Agents-Skills · LN-IA · 14 décembre 2026.
 | Tester | Vérifier chemins, titre, sources et aperçu disponible | Contrôles statiques réussis ; trois URL source accessibles ; relecture déclarée faite par le pilote | Local réalisé ; Jekyll et mobile final à vérifier |
 | Versionner | Le pilote demande de passer à la suite après relecture | Racine autonome vérifiée ; huit fichiers indexés ; diff complet relu et contrôle sans erreur ; commit 7f6edbd ; arbre propre, aucun remote | Réalisé localement |
 | Documenter | Procédure de lecture et limites dans le README | Reprise décrite ; état distant explicite ; relecture déclarée faite | Réalisé localement |
-| Prouver | Après accords distants séparés | Dépôt, push, exécution Pages, URL et petit écran réellement vérifiés | Non réalisé |
+| Prouver | Création, remote et push explicitement autorisés avec logo LN-IA | Dépôt public créé, historique initial vide, origin configuré, main poussé au commit d4023f0 et SHA distant identique | GitHub réalisé ; activation Pages, URL du site et petit écran en attente |
 
 Critères : guide accessible à un débutant, trois exemples sourcés au SHA, aucun lien du site hors docs, quatre pièces aux chemins imposés, état initial distinct des résultats. Aucun succès distant anticipé.
 

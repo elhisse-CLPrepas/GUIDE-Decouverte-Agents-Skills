@@ -47,3 +47,11 @@ Rendu Jekyll, recette mobile finale et autres liens externes à contrôler. Cré
 Le pilote autorise explicitement la création du dépôt public elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills, origin et le push de main. Il demande le logo pratiques/logo-LN-IA.png. Copie sans transformation vers docs/assets/logo-LN-IA.png et insertion dans README et docs/index.md avec texte alternatif. SHA-256 source et copie identiques : C5DEB19A2D80B8C53939844FBDCD3ED80FF5ADCDD2F865E77F22FFA176E4C963.
 
 Compte GitHub observé par gh api user : elhisse-CLPrepas. Consultation de la cible : HTTP 404 avant création. La création et le push restent à exécuter à cet instant. Pages non autorisé et non activé par cette étape.
+
+### Résultat distant observé après exécution
+
+Commit logo : `d4023f03b4e06f474ce73cedd456812f1927853a`. Contrôle des chemins d’image et égalité SHA-256 : réussis ; diff indexé relu et git diff --cached --check sans erreur. Le code parent n’a pas changé ; les contrôles npm réussis précédemment ne sont pas relancés pour cet ajout documentaire.
+
+`gh repo create elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills --public` : code 0, URL https://github.com/elhisse-CLPrepas/GUIDE-Decouverte-Agents-Skills. Racine production contrôlée, origin ajouté vers cette seule cible ; git ls-remote origin : sortie vide, code 0 avant push. `git push --set-upstream origin main` : code 0. git ls-remote origin refs/heads/main renvoie d4023f03b4e06f474ce73cedd456812f1927853a. git status --short --branch : main...origin/main sans modification. Cette mise à jour consigne le résultat dans un commit de suivi à pousser dans le même périmètre autorisé.
+
+L’état NON RÉALISÉ mentionné plus haut décrit les étapes antérieures. État courant : dépôt et premier push RÉALISÉS ; activation Pages NON RÉALISÉE, URL du site NON VÉRIFIÉE. Validation pédagogique au pilote.

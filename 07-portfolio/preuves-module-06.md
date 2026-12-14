@@ -7,7 +7,7 @@ GUIDE-Decouverte-Agents-Skills · 14 décembre 2026.
 | S21 · Organiser | Séparer lecture et production, respecter les chemins | Arborescence locale observée ; aucune preuve personnelle antérieure S21 fournie ici. |
 | S22 · Produire et tester | Rédiger un changement limité et contrôler | Guide local et recette S24 ; aucun travail antérieur S22 attribué au candidat. |
 | S23 · Versionner | Comparer travail, index et commit | Dépôt production sur main ; premier commit 7f6edbd limité aux huit fichiers prévus, arbre propre après enregistrement ; aucune preuve personnelle antérieure S23 ajoutée. |
-| S24 · Documenter et prouver | README, workflow, état observé et reprise | Quatre pièces créées ; voir preuve-24-documentation.md. Publication et validation pédagogique en attente. |
+| S24 · Documenter et prouver | README, workflow, état observé et reprise | Quatre pièces créées ; dépôt GitHub public et push main réalisés avec logo LN-IA ; voir preuve-24-documentation.md. Pages et validation pédagogique en attente. |
 
 Cette pratique complète les onze rubriques du support S24 sans modification du support. Les dépôts de démonstration S23 et l’application Module 06 restent des références de l’atelier, pas des preuves de réalisation personnelle du guide.
 
