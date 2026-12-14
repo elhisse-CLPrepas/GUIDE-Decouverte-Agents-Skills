@@ -8,7 +8,7 @@ Fichiers publics prévus : README.md, docs/index.md, docs/_config.yml, .gitignor
 
 Le site est destiné à Jekyll, thème Cayman, source main:/docs à confirmer lors de la phase distante. Aucun `.nojekyll`. Le rendu Jekyll final n’est pas encore vérifié. Ne pas ajouter de package npm à ce projet documentaire.
 
-Le pilote a déclaré la relecture faite et demandé de passer à l’étape suivante le 14 décembre 2026. `git init --initial-branch=main` a initialisé production ; `git rev-parse --show-toplevel` confirme sa racine autonome. Premier commit en préparation : sélectionner explicitement les huit fichiers, relire tout `git diff --cached` et exécuter `git diff --cached --check`. Après enregistrement, relever le SHA avec `git rev-parse HEAD` et contrôler `git status --short --branch`.
+Le pilote a déclaré la relecture faite et demandé de passer à l’étape suivante le 14 décembre 2026. `git init --initial-branch=main` a initialisé production ; `git rev-parse --show-toplevel` confirme sa racine autonome. Les huit fichiers ont été explicitement indexés, le diff complet relu et `git diff --cached --check` réussi. Premier commit : `7f6edbd10e9acb0d8d5e5a98aceae4f8ccc8555e`. État observé ensuite : main, arbre propre, aucun remote. Une mise à jour documentaire consigne ce résultat dans un commit de suivi.
 
 Avant chaque acte distant : soumettre compte/dépôt, branche, fichiers, visibilité, source Pages, effets et retour possible. Cible historique proposée dans le prompt : elhisse-CLPrepas/demo-s24-guide-skills, non confirmée ; le titre choisi ne décide pas automatiquement du nom du dépôt. Création, push et activation Pages sont distincts. Ne jamais pousser vers anthropics/skills.
 

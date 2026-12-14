@@ -36,4 +36,8 @@ Recette statique réussie. Le 14 décembre 2026, le pilote déclare « la relect
 
 `git init --initial-branch=main` : code 0. `git rev-parse --show-toplevel` : racine exacte production. `git status --short --branch` : main sans commit, huit fichiers à sélectionner. `git remote -v` : sortie vide. Contrôle des exclusions : .env, .env.local, test.pem, node_modules/test et _site/index.html sont exclus ; .env.example ne l’est pas (code 1 attendu de git check-ignore pour ce dernier).
 
-Premier commit en préparation à la date de cette rédaction. Son SHA et son état final seront relevés après exécution. Rendu Jekyll, recette mobile finale et autres liens externes à contrôler. Création distante, push et activation Pages NON RÉALISÉS. URL publique NON VÉRIFIÉE.
+Premier commit réalisé : `7f6edbd10e9acb0d8d5e5a98aceae4f8ccc8555e`, message « Créer GUIDE-Decouverte-Agents-Skills ». Huit fichiers, 222 lignes ajoutées. Diff indexé complet relu ; `git diff --cached --check` code 0. Après commit, `git status --short --branch` affiche uniquement main : arbre propre. Aucun remote.
+
+Incident : la différence de propriétaire a aussi bloqué production. Résolution par option `git -c safe.directory=<racine exacte de production>` limitée aux commandes exécutées, sans modification de configuration globale. La sélection, le contrôle et le commit ont ensuite réussi. Cette mise à jour documentaire consigne les observations dans un commit de suivi.
+
+Rendu Jekyll, recette mobile finale et autres liens externes à contrôler. Création distante, push et activation Pages NON RÉALISÉS. URL publique NON VÉRIFIÉE.

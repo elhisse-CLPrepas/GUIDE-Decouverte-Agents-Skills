@@ -35,6 +35,6 @@ Vérifier les chemins relatifs, les trois références figées au SHA source et 
 
 ## État de publication
 
-Production locale rédigée, contrôles statiques réussis ; relecture déclarée faite par le pilote le 14 décembre 2026. Dépôt Git autonome initialisé sur main ; premier commit en préparation. Création GitHub, push et activation Pages : NON RÉALISÉS pendant cette pratique. URL publique : NON VÉRIFIÉE. Décision pédagogique : À PRENDRE PAR LE PILOTE.
+Production locale rédigée, contrôles statiques réussis ; relecture déclarée faite par le pilote le 14 décembre 2026. Dépôt Git autonome sur main ; premier commit créé : `7f6edbd10e9acb0d8d5e5a98aceae4f8ccc8555e` (huit fichiers, arbre propre après enregistrement). Création GitHub, push et activation Pages : NON RÉALISÉS pendant cette pratique. URL publique : NON VÉRIFIÉE. Décision pédagogique : À PRENDRE PAR LE PILOTE.
 
 La cible distante, sa visibilité et la source `main:/docs` seront soumises séparément. Modifier le README seul ne met pas à jour la page du site : adapter aussi `docs/index.md`.

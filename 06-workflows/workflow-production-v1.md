@@ -9,7 +9,7 @@ GUIDE-Decouverte-Agents-Skills · LN-IA · 14 décembre 2026.
 | Planifier | Trois exemples et plan soumis puis validés par le pilote | README, docs, exclusions et quatre pièces prévus | Réalisé |
 | Produire | Synthèses originales et attribution | Huit fichiers locaux créés | Réalisé |
 | Tester | Vérifier chemins, titre, sources et aperçu disponible | Contrôles statiques réussis ; trois URL source accessibles ; relecture déclarée faite par le pilote | Local réalisé ; Jekyll et mobile final à vérifier |
-| Versionner | Le pilote demande de passer à la suite après relecture | Git initialisé sur main ; racine autonome confirmée ; aucun remote | Premier commit en préparation |
+| Versionner | Le pilote demande de passer à la suite après relecture | Racine autonome vérifiée ; huit fichiers indexés ; diff complet relu et contrôle sans erreur ; commit 7f6edbd ; arbre propre, aucun remote | Réalisé localement |
 | Documenter | Procédure de lecture et limites dans le README | Reprise décrite ; état distant explicite ; relecture déclarée faite | Réalisé localement |
 | Prouver | Après accords distants séparés | Dépôt, push, exécution Pages, URL et petit écran réellement vérifiés | Non réalisé |
 
